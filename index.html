@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cadillac F1 Incremental</title>
+<style>
+  body { background:#0b0e14; color:#eaeaea; font-family:Arial,sans-serif; text-align:center; padding:20px; }
+  h1 { color:#d4af37; margin-bottom: 6px; }
+  .sub { opacity: .85; margin-top: 0; }
+  button {
+    padding:10px 14px; margin:6px; font-size:16px; cursor:pointer;
+    border-radius:10px; border:1px solid #444; background:#111827; color:#eaeaea;
+  }
+  button:hover { filter: brightness(1.15); }
+  button:active { transform: scale(0.98); }
+
+  .panel {
+    border:1px solid #444; padding:14px; margin:10px auto; width:min(380px, 92vw);
+    border-radius: 14px; background: rgba(255,255,255,0.02);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  }
+  .row { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .tiny { font-size: 12px; opacity: .7; }
+  .kpi { font-size: 18px; }
+  .warn { color:#ffcc66; }
+
+  /* --- Animations --- */
+  .pop { animation: pop 220ms ease-out; }
+  @keyframes pop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+  }
+
+  .shake { animation: shake 260ms ease-in-out; }
+  @keyframes shake {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(-4px); }
+    40% { transform: translateX(4px); }
+    60% { transform: translateX(-3px); }
+    80% { transform: translateX(3px); }
+    100% { transform: translateX(0); }
+  }
